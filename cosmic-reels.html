@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cosmic Reels</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Rajdhani:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="cosmic-reels.css">
+</head>
+<body>
+
+  <div id="jackpot-overlay"></div>
+  <div id="jackpot-display">
+    <span id="jackpot-label">JACKPOT</span>
+    <span id="jackpot-value">10,000×</span>
+  </div>
+
+  <div id="slot-machine">
+    <div id="grid">
+      <div class="cell" id="c00"></div>
+      <div class="cell" id="c01"></div>
+      <div class="cell" id="c02"></div>
+      <div class="cell" id="c10"></div>
+      <div class="cell" id="c11"></div>
+      <div class="cell" id="c12"></div>
+      <div class="cell" id="c20"></div>
+      <div class="cell" id="c21"></div>
+      <div class="cell" id="c22"></div>
+    </div>
+  </div>
+
+  <div id="controls">
+    <div class="stat-box">
+      <span class="stat-label">BET</span>
+      <span class="stat-value" id="bet-display">$ 1.00</span>
+    </div>
+    <button id="spin-btn">SPIN</button>
+    <div class="stat-box">
+      <span class="stat-label">BALANCE</span>
+      <span class="stat-value" id="balance-display">$ 100.00</span>
+    </div>
+  </div>
+
+  <div id="result-msg"></div>
+
+  <script src="cosmic-reels.js"></script>
+</body>
+</html>
