@@ -14,7 +14,7 @@ A space-themed slot machine prototype built as a game design study project.
 | ⭐ Star | 25% | 3× |
 | 🌙 Moon | 30% | 2× |
 
-**Grid:** 3×3 — **Paylines:** 3 fixed — **RTP:** ~94.7% (Monte Carlo validated)
+**Grid:** 3×3 — **Paylines:** 3 fixed — **RTP:** 94% (93.5% Monte Carlo validated)
 
 ## Features
 
